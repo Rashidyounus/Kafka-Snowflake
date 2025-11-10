@@ -1,0 +1,10 @@
+alter user RASHID 
+set rsa_public_key='-------';
+
+desc user Rashid;
+
+CREATE TABLE MY_SNOWFLAKE_TABLE (
+  VALUE VARIANT
+);
+
+SELECT * from MY_SNOWFLAKE_TABLE;
